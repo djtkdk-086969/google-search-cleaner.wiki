@@ -30,6 +30,8 @@
 
 テキストファイルとしてエクスポートした場合は「条件文字列」以外の情報が欠落します。
 
+サンプル: [JSON](https://github.com/djtkdk-086969/google-search-cleaner/blob/master/samples/exported_ruleset_okwave.json) [URLリスト](https://github.com/djtkdk-086969/google-search-cleaner/blob/master/samples/exported_ruleset_okwave.txt)
+
 ## 活動ログ
 次の記録を見ることができます。
 * 検索結果において適用されたルール
