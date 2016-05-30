@@ -4,3 +4,4 @@
 * [各部の機能説明](Functions)
 * [その他の機能説明](Minor_Functions)
 * [ルール仕様書](Rule)
+* [技術的解説](Technical)
