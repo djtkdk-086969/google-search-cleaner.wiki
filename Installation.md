@@ -3,7 +3,7 @@
 ## ユーザースクリプトマネージャーのインストール
 本スクリプトを利用するには、最初にユーザースクリプトマネージャーのインストールが必要です。
 
-Firefoxをお使いの方はGreasemonkeyを、Chromeをお使いの方はTampermonkeyをインストールしてください。
+Firefoxをお使いの方は[Greasemonkey](https://addons.mozilla.jp/firefox/details/748)を、Chromeをお使いの方は[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)をインストールしてください。
 
 ## スクリプトのインストール
 GreasemonkeyをインストールしたFirefoxで、`Google_Search_Cleaner.user.js`(Greasy Forkから入手した場合は`Google掃除機(仮称).user.js`)を開くとインストール画面が表示されます。表示されている内容を理解したら「インストール」をクリックしてください。
