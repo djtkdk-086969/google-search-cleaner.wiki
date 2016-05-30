@@ -49,6 +49,8 @@ Googleの言語設定が「日本語」以外の場合は正常に動作しな�
 * Mozilla Firefox (バージョン46以降)
 * Greasemonkey (バージョン3.8以降)
 
+Chrome + Tampermonkeyでも動作するものと思われますが、未検証です。
+
 ## ライセンス
 [GPL v3](http://www.gnu.org/copyleft/gpl.html)
 
