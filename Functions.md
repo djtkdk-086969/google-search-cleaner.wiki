@@ -1,14 +1,16 @@
 # 各部の説明
 各部分をクリックすると説明に移動します。
 
-[![Demonstration](img/gsc_config_c1.png)](Functions#ルールセットの編集)
-[![Demonstration](img/gsc_config_c2.png)](Functions#ルールセットの管理)
-[![Demonstration](img/gsc_config_c3.png)](Functions#活動ログ)
-[![Demonstration](img/gsc_config_c4.png)](Functions#その他の設定)
-[![Demonstration](img/gsc_config_c5.png)](Functions#バックアップ復元初期化)
-![Demonstration](img/gsc_config_c6.png)
+[![ルールセットの編集](img/gsc_config_c1.png)](Functions#ルールセットの編集)
+[![ルールセットの管理](img/gsc_config_c2.png)](Functions#ルールセットの管理)
+[![活動ログ](img/gsc_config_c3.png)](Functions#活動ログ)
+[![その他の設定](img/gsc_config_c4.png)](Functions#その他の設定)
+[![バックアップ/復元/初期化](img/gsc_config_c5.png)](Functions#バックアップ復元初期化)
+[![バージョン情報](img/gsc_config_c6.png)](Functions#バージョン情報)
 
 ## ルールセットの編集
+![ルールセットの編集](img/gsc_config_e1.png)
+
 上のリストボックスからルールセットを選択し、編集します。
 ルールの「対象」「検索方法」「動作」「レベル」の仕様については[ルールの仕様](Rule)をご参照ください。
 
@@ -25,6 +27,8 @@
 最下部の「変更を保存」をクリックしない限りルールセットの変更は適用されない(「全設定の初期化」を除く)ので、操作を誤った場合は「変更を破棄」をクリックするかページを再読み込みしてください。
 
 ## ルールセットの管理
+![ルールセットの管理](img/gsc_config_e2.png)
+
 ### ルールセットの表示名/追加/削除
 「現在のルールセットの表示名」では、現在のルールセットの表示名(ブロックされた検索結果の通知文などに表示されるもの)を変更できます。
 「現在のルールセットの削除」をクリックすると、現在のルールセットが削除されます。ただし、現在のルールセットが唯一のものである場合は削除できません。
@@ -42,6 +46,8 @@
 サンプル: [JSON](https://github.com/djtkdk-086969/google-search-cleaner/blob/master/samples/exported_ruleset_okwave.json) [URLリスト](https://github.com/djtkdk-086969/google-search-cleaner/blob/master/samples/exported_ruleset_okwave.txt)
 
 ## 活動ログ
+![活動ログ](img/gsc_config_e3.png)
+
 次の記録を見ることができます。
 * 検索結果において適用されたルール
 * 検索語句無視対策機能(有効になっている場合)
@@ -56,11 +62,15 @@ T/KW(タイトル/キーワード)、URL、RS(ルールセット)の各列に[�
 (「完全に非表示」ルールは「○○○を絶対に見たくない!」という需要を満たすために存在しているためこのような仕様としています)
 
 ## その他の設定
+![その他の設定](img/gsc_config_e4.png)
+
 結果表示ウィンドウのスクロール追従やアニメーション、その他実装済機能の有効・無効を切り替えることができます。
 
 詳細は[その他の機能説明](Minor_Functions)をご参照ください。
 
 ## バックアップ/復元/初期化
+![バックアップ/復元/初期化](img/gsc_config_e5.png)
+
 「ファイルにバックアップ」「ファイルから復元」では、現在の設定をJSON形式でバックアップ・復元します。
 
 JSON形式のファイルを編集できる方は次の方法でルールセット編集を行うほうが早いかもしれません。
@@ -73,3 +83,8 @@ JSON形式のファイルを編集できる方は次の方法でルールセッ�
 
 **注意! この設定画面の全ての変更は「変更を保存」をクリックするまで保存されませんが、
 「全設定の初期化」だけはすぐに適用されます。**
+
+## バージョン情報
+![バージョン情報](img/gsc_config_e6.png)
+
+本スクリプトの説明を表示します。
