@@ -9,9 +9,9 @@
 
 各ボタンをクリックすると非表示対象となった検索結果を一時的に表示します。もう一度クリックすると元に戻ります。(例えば動作が「非表示」の場合は「非表示ルール: ~~example.com~~」と表示されます。動作は選べます。詳しくは[ルールの仕様書](Rule)をご覧ください。)
 
-![結果表示ウィンドウ(問題なし)](wiki/img/gsc_status.png "Demonstration")
-![結果表示ウィンドウ(処理済)](wiki/img/gsc_status_2.png "Demonstration")
-![結果表示ウィンドウ(処理済2)](wiki/img/gsc_status_3.png "Demonstration")
+![結果表示ウィンドウ(問題なし)](img/gsc_status.png)
+![結果表示ウィンドウ(処理済)](img/gsc_status_2.png)
+![結果表示ウィンドウ(処理済2)](img/gsc_status_3.png)
 
 ## 設定画面の開き方
 Firefoxの場合は、ツールバーの「Greasemonkey」ボタン(猿のアイコン)の横の「▼」をクリックし、表示されたメニューから「ユーザスクリプトコマンド」→「Google掃除機 設定」を選択すると設定画面が開きます。
