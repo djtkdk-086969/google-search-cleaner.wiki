@@ -1,4 +1,13 @@
 # 各部の説明
+各部分をクリックすると説明に移動します。
+
+[![Demonstration](img/gsc_config_c1.png)](Functions#ルールセットの編集)
+[![Demonstration](img/gsc_config_c2.png)](Functions#ルールセットの管理)
+[![Demonstration](img/gsc_config_c3.png)](Functions#活動ログ)
+[![Demonstration](img/gsc_config_c4.png)](Functions#その他の設定)
+[![Demonstration](img/gsc_config_c5.png)](Functions#バックアップ復元初期化)
+![Demonstration](img/gsc_config_c6.png)
+
 ## ルールセットの編集
 上のリストボックスからルールセットを選択し、編集します。
 ルールの「対象」「検索方法」「動作」「レベル」の仕様については[ルールの仕様](Rule)をご参照ください。
