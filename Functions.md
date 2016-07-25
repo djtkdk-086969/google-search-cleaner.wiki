@@ -41,9 +41,11 @@
 
 また、「選択範囲をエクスポート」では、上の「ルールセットの編集」における選択範囲をJSON形式、およびURLリスト(テキストファイル)としてエクスポートできます。
 
-テキストファイルとしてエクスポートした場合は「条件文字列」以外の情報が欠落します。
-
 サンプル: [JSON](https://github.com/djtkdk-086969/google-search-cleaner/blob/master/samples/exported_ruleset_okwave.json) [URLリスト](https://github.com/djtkdk-086969/google-search-cleaner/blob/master/samples/exported_ruleset_okwave.txt)
+
+注意: テキストファイルとしてエクスポートした場合は「条件文字列」以外の情報が欠落します。
+
+注意: 本スクリプトの設定情報には使用者の趣味・嗜好・思想・信条などのプライバシーにかかわる情報が含まれる場合があります。そのため、エクスポートされたファイルの扱いには細心の注意を払ってください。
 
 ## 活動ログ
 ![活動ログ](img/gsc_config_e3.png)
