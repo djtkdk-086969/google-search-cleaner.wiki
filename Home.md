@@ -9,8 +9,8 @@ Google掃除機(仮称)は、Googleの検索結果から特定のページを非
 
 [![Demonstration](wiki/img/demo.thumb.png "Demonstration")](wiki/img/demo.png)
 
-## 機能
-本スクリプトは以下の機能を有しています。
+## 特長
+本スクリプトには以下の機能があります。
 * 検索結果を非表示にする条件を詳細に指定可能
 * 条件に合致した検索結果について非表示にする以外の動作(警告の表示など)を行う
 * 条件とそれに合致した検索結果に対する操作を合わせたルールの集まり(ルールセット)の複数作成・管理機能
@@ -32,7 +32,8 @@ For non-Japanese speakers: This script might not work properly if you are using 
 Google検索における動作が確実に遅くなります。
 また、Googleの検索結果を読み込んでから本スクリプトによる処理が完了するまで時間がかかる場合があり、見たくないものが一瞬表示されることがあります。
 
-~~Googleのインスタント検索機能をオフにすることを推奨します。~~ Ver. 1.1.0.078よりインスタント検索に対応しました。
+~~Googleのインスタント検索機能をオフにすることを推奨します。~~
+Ver. 1.1.0.078よりインスタント検索に対応しました。
 
 仕様が突然変更される場合があるため、Greasemonkey/Tampermonkeyにおけるスクリプトの自動更新をオフにすることを推奨します。
 
@@ -56,6 +57,9 @@ Googleの言語設定が「日本語」以外の場合は正常に動作しな�
 * Tampermonkey (最新版)
 
 Ver. 1.1.0.078よりGoogle Chromeに対応しました。
+
+## その他の入手先
+本スクリプトは[Greasy Fork](https://greasyfork.org/scripts/19620)でも公開しています。
 
 ## ライセンス
 [GPL v3](http://www.gnu.org/copyleft/gpl.html)

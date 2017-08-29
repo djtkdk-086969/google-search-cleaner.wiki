@@ -3,7 +3,11 @@
 ## ユーザースクリプトマネージャーのインストール
 本スクリプトを利用するには、最初にユーザースクリプトマネージャーのインストールが必要です。
 
-Firefoxをお使いの方は[Greasemonkey](https://addons.mozilla.jp/firefox/details/748)を、Chromeをお使いの方は[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)をインストールしてください。
+Firefoxをお使いの方は
+[Greasemonkey](https://addons.mozilla.jp/firefox/details/748)
+を、Chromeをお使いの方は
+[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+をインストールしてください。
 
 本スクリプト自体には利用統計を収集する機能はありませんが、GreasemonkeyおよびTampermonkeyには匿名の利用統計を収集する機能があります。
 Greasemonkeyでは「オプトイン」をクリックしない限り有効にはなりませんが、Tampermonkeyではデフォルトで有効になっています。情報収集を好まない方は無効にすることをお勧めします。
