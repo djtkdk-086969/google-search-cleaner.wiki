@@ -1,4 +1,5 @@
 * [概要](Home)
+* [機能制限](Limitations)
 * [インストール方法](Installation)
 * [使い方](Usage)
 * [各部の機能説明](Functions)
