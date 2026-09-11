@@ -9,6 +9,8 @@ Google掃除機(仮称)は、Googleの検索結果から特定のページを非
 
 [![Demonstration](wiki/img/demo.thumb.png "Demonstration")](wiki/img/demo.png)
 
+**注意: Googleにログインしていない状態では、URLに基づく処理に制限があります。詳しくは[機能制限](Limitations)をご参照ください。**
+
 ## 特長
 本スクリプトには以下の機能があります。
 * 検索結果を非表示にする条件を詳細に指定可能
